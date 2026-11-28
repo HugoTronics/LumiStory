@@ -140,6 +140,12 @@ Local narration can run offline. Online narration sends your prompt and relevant
 
 LumiStory verifies its signed update feed and installer checksum, and creates a backup before applying an update.
 
+### Importing older LumiStory stories (v1.6.4)
+
+If you have an individual story exported as a `.zip` by LumiStory's predecessor (Lumencia Story Desk v1.6.4), keep the original file and rename a copy from `.zip` to `.lumistory`. Then use the story import option in LumiStory.
+
+The developer successfully tested this with older exported stories, including stories associated with older world versions. Compatibility with every historical export is not guaranteed. This procedure is for **individual story exports**, not full installation backups or exports from other applications such as OOC. Do not extract or repackage the archive.
+
 ## Community & development
 
 LumiStory is in its first public beta. Feedback is welcome, especially on narrative consistency, model compatibility and usability.
