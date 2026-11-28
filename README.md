@@ -27,11 +27,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/lumistory-gameplay.png" alt="A real LumiStory play session showing illustrated dialogue, character expressions and the player message composer" width="650"><br>
-  <sub>A glimpse of a story in progress — actual gameplay capture, cropped for readability.</sub>
-</p>
-
-<p align="center">
   <a href="#features">Features</a> ·
   <a href="#choose-your-narrator">AI narrators</a> ·
   <a href="#getting-started">Getting started</a> ·
@@ -64,8 +59,8 @@ Two playable stories are included to get you started. You can also create your o
 | **Your pace** — write freely, add notes for the narrator or use optional reply suggestions when you need inspiration. | **Local Connect** — pair your phone or tablet on the same trusted private network and continue playing while the host PC runs LumiStory. |
 
 <p align="center">
-  <img src="assets/narration.webp" alt="Narration style, character control, response length and user notes in LumiStory" width="650"><br>
-  <sub>Choose how your story is told, without giving up control of your character.</sub>
+  <img src="assets/live-session.png" alt="LumiStory Beta 0.1 in play, with illustrated dialogue, character portraits, a scene panel and player input" width="700"><br>
+  <sub>A live story scene inside LumiStory.</sub>
 </p>
 
 Memory, portraits and relationships are designed to help maintain continuity. They can be reviewed and corrected, and their accuracy depends on your chosen model and settings.
