@@ -27,6 +27,11 @@
 </p>
 
 <p align="center">
+  <img src="assets/lumistory-gameplay.png" alt="A real LumiStory play session showing illustrated dialogue, character expressions and the player message composer" width="650"><br>
+  <sub>A glimpse of a story in progress — actual gameplay capture, cropped for readability.</sub>
+</p>
+
+<p align="center">
   <a href="#features">Features</a> ·
   <a href="#choose-your-narrator">AI narrators</a> ·
   <a href="#getting-started">Getting started</a> ·
