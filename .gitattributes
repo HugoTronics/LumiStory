@@ -1,2 +1,4 @@
 latest.json -text
 latest.json.sig -text
+latest-android.json -text
+latest-android.json.sig -text
