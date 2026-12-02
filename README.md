@@ -49,7 +49,7 @@ In LumiStory, you play the protagonist while the AI narrates the world around yo
 
 That is the basic idea. Your next move is up to you.
 
-Two playable worlds are included to get you started: **Lumencia Academy** and **Hero's Chronicle**. You can also create your own worlds from scratch or import worlds shared by the community.
+Two playable worlds are included to get you started. You can also create your own worlds from scratch or import worlds shared by the community.
 
 ## Features
 
