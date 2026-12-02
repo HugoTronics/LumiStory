@@ -81,7 +81,7 @@ LumiStory does not bundle an AI model. Instead, it lets you choose how your narr
 | --- | --- | --- |
 | **Online API** | Connect OpenRouter or another supported provider, including OpenAI, Anthropic and compatible endpoints. Provider charges and usage limits apply. | Windows and Android |
 | **Ollama (local)** | Run an AI model on your own computer, with no per-message API charge. Speed and model size depend on your hardware. | Windows |
-| **ChatGPT connection (experimental)** | A sign-in option is present in the app. Account access and availability for this distribution are not guaranteed. | Android support is not confirmed |
+| **ChatGPT connection** | A sign-in option is present in the app, only with premium account. | Windows and Android |
 
 - **Local:** install [Ollama](https://ollama.com/download), then let the setup guide detect it and help you choose or download a model.
 - **Online API:** create an account with a provider such as [OpenRouter](https://openrouter.ai/), enter its API key and choose a model in LumiStory. Check pricing before playing, as longer replies and additional story analysis can increase usage.
@@ -159,6 +159,8 @@ LumiStory is in its first public beta. Feedback is welcome, especially on narrat
 ### Source code
 
 LumiStory is distributed as a compiled Windows and Android application. This repository is for downloads, announcements and player feedback. The application source code is not included.
+
+The source code will be made available once the codebase cleanup and engine optimization are complete. There is currently no planned release date.
 
 GitHub's automatically generated source archives contain only the distribution repository files. To play, download the Windows installer or Android APK.
 
