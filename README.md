@@ -22,7 +22,7 @@
 <p align="center">
   <strong><a href="https://github.com/HugoTronics/LumiStory/releases/download/v0.1.0-beta.2/LumiStory-Setup-0.1.0-beta.2.exe">Download for Windows</a></strong>
   &nbsp;·&nbsp;
-  <strong><a href="https://github.com/HugoTronics/LumiStory/releases/download/v0.1.0-beta.2/LumiStory-0.1.0-beta.2-2.apk">Download for Android</a></strong>
+  <strong><a href="https://github.com/HugoTronics/LumiStory/releases/download/v0.1.0-beta.2/LumiStory-0.1.0-beta.2-3.apk">Download for Android</a></strong>
   &nbsp;·&nbsp;
   <a href="https://github.com/HugoTronics/LumiStory/releases">Releases</a>
   &nbsp;·&nbsp;
@@ -102,7 +102,7 @@ Android runs the story engine on the phone itself, but uses an online provider f
 | Platform | Download | Requirements |
 | --- | --- | --- |
 | Windows | **[Download Windows installer](https://github.com/HugoTronics/LumiStory/releases/download/v0.1.0-beta.2/LumiStory-Setup-0.1.0-beta.2.exe)** | Windows 10 or 11, 64-bit |
-| Android | **[Download Android APK](https://github.com/HugoTronics/LumiStory/releases/download/v0.1.0-beta.2/LumiStory-0.1.0-beta.2-2.apk)** | Android 8 or later, ARM64, up-to-date Android System WebView |
+| Android | **[Download Android APK](https://github.com/HugoTronics/LumiStory/releases/download/v0.1.0-beta.2/LumiStory-0.1.0-beta.2-3.apk)** | Android 8 or later, ARM64, up-to-date Android System WebView |
 
 **Windows:** run the downloaded installer and follow its instructions. It offers to install Microsoft Edge WebView2 Runtime if needed.
 

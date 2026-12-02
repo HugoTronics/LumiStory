@@ -1,12 +1,12 @@
 {
  "format": "lumistory-release",
  "version": "0.1.0-beta.2",
- "published_at": "2026-12-01T21:28:26+00:00",
+ "published_at": "2026-12-02T07:27:59+00:00",
  "notes": "LumiStory is an interactive fiction app for Windows. Create a protagonist, choose a world and play a story with an AI narrator. Use an Ollama model on your PC or connect a supported online provider.\n\n- **A clock for every story.** The narrator keeps the time, date and weather: each reply moves the story clock forward, and you can correct it from the scene details.\n- **Easier reading.** Large portraits with custom expressions, a portrait gallery for each world, and narration settings for pacing and style. The page no longer follows a reply while it is written: after you send, the new reply starts at the top, and portraits, analysis and suggestions arriving later do not move the line you are reading.\n- **Updated worlds.** Lumencia Academy 2.2.1 adds new openings, deeper characters and factions and more lore. Hero's Chronicle 1.0.6 refines its characters, places and scenarios.\n- **A refreshed desktop interface.** A calm, sober look with clearer navigation, panels, menus and dialogs, discreet hover effects, and short animations that follow your system's reduced-motion setting.\n- **LumiStory on Android (preview).** The same stories and worlds on a phone, published separately as an APK, with the same calmer reading.\n- **Model advice.** Recommended models are shown with their current prices in the provider settings.\n\nDownload `LumiStory-Setup-0.1.0-beta.2.exe` for 64-bit Windows 10 or 11 and check it against `SHA256SUMS.txt`. The installer offers Microsoft Edge WebView2 if it is missing. Windows may display a SmartScreen warning because the installer has no Authenticode signature. The updater verifies the signed feed and installer before making a backup and applying an update.\n\nBeta builds do not guarantee that older stories carry over: make a full backup before updating, and export the stories you want to keep.\n\n[Discord community](https://discord.com/invite/cwJdYGsRvA) · [GitHub Issues](https://github.com/HugoTronics/LumiStory/issues)\n",
  "installer": {
   "name": "LumiStory-Setup-0.1.0-beta.2.exe",
   "url": "https://github.com/HugoTronics/LumiStory/releases/download/v0.1.0-beta.2/LumiStory-Setup-0.1.0-beta.2.exe",
-  "sha256": "a7edf2304208a9b8652327b9f9ec22e5057a143f11049af6901f16fb2c419747",
-  "size": 106549860
+  "sha256": "039c86da5d6f6b71551cb70b73f5bad631d67db9f4e619f80e7fc4970183a267",
+  "size": 106552067
  }
 }

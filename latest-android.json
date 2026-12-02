@@ -1,15 +1,15 @@
 {
  "format": "lumistory-android-release",
  "version": "0.1.0-beta.2",
- "published_at": "2026-12-01T22:08:24+00:00",
+ "published_at": "2026-12-02T07:59:49+00:00",
  "notes": "LumiStory 0.1.0-beta.2 for Android (preview): the same story engine, interface and worlds as the Windows version, made for touch.\n\n- A clock for every story: time, date and weather move with each reply, and you can correct them from the scene details.\n- Large portraits with custom expressions and a portrait gallery for each world.\n- Calmer reading: the page no longer follows a reply while it is written. After you send, the new reply starts at the top, and portraits, analysis and suggestions arriving later do not move the line you are reading.\n- Lumencia Academy 2.2.1 and Hero's Chronicle 1.0.6.\n\nBefore updating, make a full backup (Settings \u2192 Data & backups) or export the stories you want to keep. Beta builds do not guarantee that older stories carry over.\n",
  "installer": {
-  "url": "https://github.com/HugoTronics/LumiStory/releases/download/v0.1.0-beta.2/LumiStory-0.1.0-beta.2-2.apk",
-  "sha256": "fa80f7b942b420bd493018eb1eee196006eb7cab0c26ab761ec8741cfd1d0d3f",
+  "url": "https://github.com/HugoTronics/LumiStory/releases/download/v0.1.0-beta.2/LumiStory-0.1.0-beta.2-3.apk",
+  "sha256": "98c227cc2086af655043b7cb36b1ea8106b1f1c45a80f92762b37498b01962c4",
   "size": 91843509
  },
  "android": {
   "application_id": "app.lumistory",
-  "version_code": 2
+  "version_code": 3
  }
 }
